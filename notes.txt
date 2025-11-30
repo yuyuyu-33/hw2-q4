@@ -1,1 +1,2 @@
 Commit 1: initial setup
+Commit 2: add more info
