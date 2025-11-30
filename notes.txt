@@ -1,2 +1,3 @@
 Commit 1: initial setup
 Commit 2: add more info
+Commit 3: bad commit
